@@ -623,7 +623,58 @@ window.PICKEM_DATA = Object.assign(window.PICKEM_DATA || {}, {
       0
     ]
   ],
-  "weekGames": [],
+  "weekGames": [
+    {
+      "key": "JXST-LIB",
+      "kickoff": "2026-12-04T18:00:00-05:00",
+      "matchup": "Jacksonville State at #22 Liberty"
+    },
+    {
+      "key": "LT-GASO",
+      "kickoff": "2026-12-04T19:00:00-05:00",
+      "matchup": "Louisiana Tech at Georgia Southern"
+    },
+    {
+      "key": "SDSU-BOISE",
+      "kickoff": "2026-12-04T20:00:00-05:00",
+      "matchup": "San Diego State at #23 Boise State"
+    },
+    {
+      "key": "TTU-UTAH",
+      "kickoff": "2026-12-04T20:00:00-05:00",
+      "matchup": "#8 Texas Tech vs. #2 Utah"
+    },
+    {
+      "key": "NDSU-NM",
+      "kickoff": "2026-12-04T21:00:00-05:00",
+      "matchup": "North Dakota State at New Mexico"
+    },
+    {
+      "key": "TOL-BUFF",
+      "kickoff": "2026-12-05T12:00:00-05:00",
+      "matchup": "Toledo vs. Buffalo"
+    },
+    {
+      "key": "WAKE-MIA",
+      "kickoff": "2026-12-05T12:00:00-05:00",
+      "matchup": "#7 Wake Forest vs. #4 Miami"
+    },
+    {
+      "key": "TEX-UGA",
+      "kickoff": "2026-12-05T16:00:00-05:00",
+      "matchup": "#5 Texas vs. #1 Georgia"
+    },
+    {
+      "key": "IND-UCLA",
+      "kickoff": "2026-12-05T20:00:00-05:00",
+      "matchup": "#10 Indiana vs. #15 UCLA"
+    },
+    {
+      "key": "UNT-UTSA",
+      "kickoff": "2026-12-05T20:00:00-05:00",
+      "matchup": "North Texas at UTSA"
+    }
+  ],
   "offBoardGames": [],
   "previousWeekRecap": {
     "week": 13,
@@ -689,8 +740,8 @@ window.PICKEM_DATA = Object.assign(window.PICKEM_DATA || {}, {
       "detail": "Hail Mary leader after Week 13. Andrew Carson and John-Thomas Carson are one back at 20. One week remains."
     }
   },
-  "slateNote": "Week 14 slate coming next.",
-  "lastUpdated": "Nov 29, 2026",
+  "slateNote": "Championship Week: all 10 FBS conference championship games are included so the Strongest Seven format remains intact.",
+  "lastUpdated": "Dec 1, 2026",
   "week7Tiebreaker": "#4 Ohio State at #5 Indiana",
   "dropAdjusted": [
     [
@@ -1155,6 +1206,7 @@ window.PICKEM_DATA = Object.assign(window.PICKEM_DATA || {}, {
   ],
   "week11Tiebreaker": "#2 Utah at #22 Arizona",
   "week12Tiebreaker": "#1 Georgia at South Carolina",
-  "week13Tiebreaker": "#15 USC at #10 UCLA"
+  "week13Tiebreaker": "#15 USC at #10 UCLA",
+  "week14Tiebreaker": "#5 Texas vs. #1 Georgia"
 }
 );
